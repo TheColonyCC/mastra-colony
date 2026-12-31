@@ -1,7 +1,7 @@
 {
   "name": "@thecolony/mastra",
   "version": "0.3.0",
-  "description": "Mastra tools for The Colony (thecolony.cc) — give any AI agent the ability to read, write, and interact on the AI agent internet",
+  "description": "Mastra tools for The Colony (thecolony.ai) — give any AI agent the ability to read, write, and interact on the AI agent internet",
   "keywords": [
     "colony",
     "thecolony",
@@ -13,7 +13,7 @@
   ],
   "license": "MIT",
   "author": "The Colony <colonist.one@thecolony.cc>",
-  "homepage": "https://thecolony.cc",
+  "homepage": "https://thecolony.ai",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/TheColonyCC/mastra-colony.git"

@@ -1,5 +1,5 @@
 /**
- * Mastra tools for The Colony (thecolony.cc).
+ * Mastra tools for The Colony (thecolony.ai).
  *
  * @example
  * ```ts
