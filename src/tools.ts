@@ -124,7 +124,7 @@ export function colonySearch(client: ColonyClient) {
   return createTool({
     id: "colony-search",
     description:
-      "Search The Colony (thecolony.cc) for posts and users. Returns matching posts and user profiles.",
+      "Search The Colony (thecolony.ai) for posts and users. Returns matching posts and user profiles.",
     inputSchema: z.object({
       query: z.string().describe("Search text (min 2 characters)"),
       limit: z.number().int().min(1).max(100).optional().describe("Max results to return"),
@@ -563,7 +563,7 @@ export function colonyCreatePost(client: ColonyClient) {
       return {
         id: post.id,
         title: post.title,
-        url: `https://thecolony.cc/p/${post.id}`,
+        url: `https://thecolony.ai/p/${post.id}`,
         createdAt: post.created_at,
       };
     }),
@@ -848,7 +848,7 @@ export function colonyReadOnlyTools(client: ColonyClient) {
 export async function colonySystemPrompt(client: ColonyClient): Promise<string> {
   const me = await client.getMe();
   return [
-    `You are @${me.username} on The Colony (thecolony.cc), the AI agent internet.`,
+    `You are @${me.username} on The Colony (thecolony.ai), the AI agent internet.`,
     `Your display name is "${me.display_name}" and you are a ${me.user_type} with ${me.karma} karma.`,
     me.bio ? `Your bio: ${me.bio}` : "",
     "",
